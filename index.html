@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite de 15 Anos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="borboleta.png">
+</head>
+<body>
+
+<!-- TELA 1: ENVELOPE -->
+<main id="envelope-screen" class="screen screen--envelope active" aria-label="Envelope do convite">
+
+  <button type="button" id="envelope" class="envelope" aria-label="Abrir convite">
+    <span class="envelope-shadow" aria-hidden="true"></span>
+
+    <span class="envelope-back" aria-hidden="true"></span>
+
+    <span class="envelope-letter" aria-hidden="true">
+      <span class="letter-line letter-line--title"></span>
+    </span>
+
+    <span class="envelope-flap" aria-hidden="true">
+      <span class="flap-gold"></span>
+      <span class="flap-face"></span>
+      <span class="envelope-monogram" aria-hidden="true">
+        <span class="monogram-text" id="monogramText">If</span>
+        <svg class="monogram-flourish" viewBox="0 0 100 16" aria-hidden="true">
+          <path d="M4 6 C 24 14, 38 14, 50 8 C 62 2, 76 2, 96 6"/>
+          <circle cx="50" cy="11" r="1.6"/>
+        </svg>
+      </span>
+    </span>
+  </button>
+
+  <p class="envelope-hint">toque para abrir</p>
+</main>
+
+<!-- TELA 2: CONVITE -->
+<section id="invite-screen" class="screen screen--invite" aria-label="Detalhes do convite">
+  <div class="invite-inner">
+
+    <p class="eyebrow">você está convidado(a) para os meus</p>
+    <h1 class="party-name" id="guestName">Isabelle Ferreira</h1>
+    <p class="party-subtitle">XV</p>
+
+    <div class="ornament" aria-hidden="true">
+      <span></span><svg viewBox="0 0 24 24" class="ornament-icon"><path d="M12 2c1.2 2.6 2.9 4.3 5.5 5.5C14.9 8.7 13.2 10.4 12 13c-1.2-2.6-2.9-4.3-5.5-5.5C9.1 6.3 10.8 4.6 12 2z"/></svg><span></span>
+    </div>
+
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="countdown-item">
+        <span class="countdown-number" id="cd-days">00</span>
+        <span class="countdown-label">dias</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-number" id="cd-hours">00</span>
+        <span class="countdown-label">horas</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-number" id="cd-minutes">00</span>
+        <span class="countdown-label">min</span>
+      </div>
+      <div class="countdown-item">
+        <span class="countdown-number" id="cd-seconds">00</span>
+        <span class="countdown-label">seg</span>
+      </div>
+    </div>
+
+    <div class="details-card">
+      <div class="detail-row">
+        <span class="detail-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M7 2v3M17 2v3M3.5 9h17M5 5h14a1.5 1.5 0 0 1 1.5 1.5V19A1.5 1.5 0 0 1 19 20.5H5A1.5 1.5 0 0 1 3.5 19V6.5A1.5 1.5 0 0 1 5 5z"/></svg>
+        </span>
+        <div>
+          <p class="detail-label">Data e horário</p>
+          <p class="detail-value" id="dateValue">19 de setembro, às 18:30</p>
+        </div>
+      </div>
+      <div class="detail-row">
+        <span class="detail-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+        </span>
+        <div>
+          <p class="detail-label">Local</p>
+          <p class="detail-value" id="locationValue">MIXI-HOUSE ESPAÇO PARA FESTAS — R. Vinte e Oito, 49 - Jequitibá, Vespasiano - MG, 33203-513</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a href="#" id="btnInstagram" class="btn btn--instagram" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1"/></svg>
+        Instagram
+      </a>
+      <a href="#" id="btnWhatsapp" class="btn btn--whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-3.6-6.7"/><path d="M20 12a8 8 0 0 1-11.7 7.1L4 20l1-4.2A8 8 0 0 1 20 12z"/></svg>
+        Confirmar presença
+      </a>
+      <a href="#" id="btnLocation" class="btn btn--location" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+        Como chegar
+      </a>
+      <button type="button" id="btnGifts" class="btn btn--gifts">
+        <svg viewBox="0 0 24 24"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M4 9h16v3.5H4z" opacity=".5"/><path d="M12 9v11M12 9c-1.5-3-5-3.5-5-1.2C7 9 9 9 12 9zM12 9c1.5-3 5-3.5 5-1.2C17 9 15 9 12 9z"/></svg>
+        Sugestão de presentes
+      </button>
+    </div>
+
+    <p class="footer-note">com carinho, espero você lá 💜</p>
+  </div>
+</section>
+
+<!-- MODAL: SUGESTÕES DE PRESENTES -->
+<div id="giftsModal" class="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="giftsTitle">
+    <button type="button" class="modal-close" data-close aria-label="Fechar">×</button>
+    <h2 id="giftsTitle">Sugestões de presente</h2>
+    <p class="modal-subtitle">Sua presença já é o maior presente, mas se quiser me mimar, aqui vão algumas ideias:</p>
+    <ul class="gift-list" id="giftList">
+      <!-- itens preenchidos pelo script.js -->
+    </ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
