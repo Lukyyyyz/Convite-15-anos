@@ -17,7 +17,7 @@ const CONFIG = {
   linkLocalizacao: "https://maps.app.goo.gl/Se9t3G4SZhGqGZzk8?g_st=ic",
 
   sugestoesPresente: [
-    "Calçados 36",
+    "Calçados 37",
     "Blusas M",
     "Calças e shorts 37",
     "Perfumes ",
